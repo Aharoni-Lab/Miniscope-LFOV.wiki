@@ -1,5 +1,23 @@
 **Miniscope-LFOV**
 Large field-of-view miniature microscope for rats and larger animals. 
-![](https://user-images.githubusercontent.com/44171252/141358170-10a967a7-eaca-48de-96f8-a1d3fa247509.jpg)
-
+<p align="center">
+  <img align="center" width="433" height="343" src="https://user-images.githubusercontent.com/44171252/141358170-10a967a7-eaca-48de-96f8-a1d3fa247509.jpg">
+</p>
 The goal of this Wiki, and the Miniscope project in general, is to help advance and disseminate miniature microscopy technology to the neuroscience community. While the Miniscope platform described here is not an off-the-shelf commercial solution, we have focused on making it as easy as possible for any neuroscience lab to build, use, and modify, requiring no soldering and only simple hands-on assembly. The Miniscope project, Miniscope repositories, and Miniscope.org are ongoing projects and will be routinely updated over the coming months and years.
+<p align="center" dir="auto">
+<p dir="auto">The Miniscope_LFOV is designed to extend the capabilities of the UCLA Miniscope for head-fixed imaging in mice, and head-free imaging to larger rodents and non-human primates. This system is capable of multiple imaging configurations, including deep brain imaging using implanted optical probes and cortical imaging through cranial windows. Some feature highlights are listed below.</p>
+<ul dir="auto">
+<li>3.6 X 2.7 mm field of view</li>
+<li>~3 µm resolution</li>
+<li>3.5 mm working distance</li>
+<li>+/-150um electronic focal adjustment</li>
+<li>Modular optics</li>
+<li>Achromatic optics</li>
+<li>13.9 grams</li>
+<li>30 mm tall</li>
+<li>Absolute head orientation sensor</li>
+<li>Requires ~1/2th the excitation power of previous systems</li>
+<li>No more soldering!</li>
+<li>Still uses only a single coaxial cable (down to 0.3mm in diameter) for power, communication, and data.</li>
+<li>New DAQ software</li>
+</ul>
