@@ -35,7 +35,7 @@ The MiniLFOV platform consists of 1) the head-mounted Miniscope LFOV, 2) Minisco
 * Visit the Miniscope [Part Procurement](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Part-Procurement) and [Buyer's Guide](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Buyer's-Guide) pages for some suggested ways of procuring the necessary parts to build a V4 Miniscope. Much of the Miniscope is constructed from off the shelf parts and optics but there are some custom components, namely the Miniscope body parts and the Miniscope Rigid-Flex PCB. This repository provides everything you need to fabricate these custom components yourself but we are also working with open-source distribution companies to try and make these custom components available from multiple sources at affordable pricing.
 * Visit the [Assembly](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Assembly)guide to understand how to assemble a MiniLFOV.
 * Visit the [Initial Testing of Assembled Miniscope](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Initial-Testing-of-Assembled-Miniscope) to read how to validate your system before imaging in animals.
-* For additional questions and help, visit the Getting Help page.
+* For additional questions and help, visit the [Getting Help](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Getting-Help) page.
 
 ### 2) Getting familiar with the Miniscope DAQ Software
 ### 3) and 4) Getting familiar with the Miniscope DAQ Box
