@@ -5,7 +5,16 @@ The MiniLFOV works with the previously released Miniscope DAQ PCB/Box. To use it
 </p>
 
 ## DAQ Schematic
-
 <p align="center">
   <img align="center" width="600" height="430" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/DAQ/DAQPCBSchematic.png">
+</p>
+
+## Power Jumper
+<p align="center">
+  <img align="center" width="503" height="162" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/DAQ/PowerJumper.png">
+</p>
+
+## Status LEDs
+<p align="center">
+  <img align="center" width="504" height="163" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/DAQ/StatusLEDs.png">
 </p>
