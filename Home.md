@@ -38,5 +38,8 @@ The MiniLFOV platform consists of 1) the head-mounted Miniscope LFOV, 2) Minisco
 * For additional questions and help, visit the [Getting Help](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Getting-Help) page.
 
 ### 2) Getting familiar with the Miniscope DAQ Software
+* Visit the Miniscope DAQ Software Repository,
+* Visit the Miniscope DAQ Software Wiki
+* Visit the Miniscope DAQ Software Releases Page
 ### 3) and 4) Getting familiar with the Miniscope DAQ Box
 ### Additional Information
