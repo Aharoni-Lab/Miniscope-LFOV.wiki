@@ -1,0 +1,3 @@
+The MiniLFOV works with the previously released Miniscope DAQ PCB/Box. To use it with the new Miniscope DAQ Software make sure you have uploaded the newest Miniscope DAQ Firmware.
+
+!https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/DAQ/DAQv3_x.png(DAQ)!
