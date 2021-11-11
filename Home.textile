@@ -1,5 +1,4 @@
 # Welcome to the Miniscope-LFOV wiki!
-Welcome to the Miniscope-v4 wiki!
 How to build and use the V4 Miniscope Platform
 1) Getting familiar with this wiki and the head-mounted V4 Miniscope.
 2) Getting familiar with the Miniscope DAQ Software
