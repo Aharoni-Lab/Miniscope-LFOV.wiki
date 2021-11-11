@@ -23,3 +23,5 @@ The MiniLFOV works with the previously released Miniscope DAQ PCB/Box. To use it
 <p align="center">
   <img align="center" width="504" height="157" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/DAQ/BootMode.png">
 </p>
+
+You can find out more about the Miniscope DAQ Hardware on the Miniscope.org website [here](http://miniscope.org/index.php/Data_Acquisition_Box).
