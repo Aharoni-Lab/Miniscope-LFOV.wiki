@@ -42,4 +42,5 @@ The MiniLFOV platform consists of 1) the head-mounted Miniscope LFOV, 2) Minisco
 * Visit the [Miniscope-DAQ-QT-Software Wiki](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/wiki) 
 * Visit the [Miniscope DAQ Software Releases](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/releases) Page
 ### 3) and 4) Getting familiar with the Miniscope DAQ Box
+The MiniLFOV works with all previously released Miniscope DAQ Boxes and PCBs. All you need to do is make sure the DAQ Box's firmware is up-to-date with the newest Miniscope DAQ Firmware.
 ### Additional Information
