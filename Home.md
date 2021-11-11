@@ -1,5 +1,4 @@
 # Welcome to the Miniscope-LFOV wiki!
-## How to build and use the Miniscope LFOV
 **[[Miniscope LFOV Wiki](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki)] [[Miniscope DAQ Software Wiki](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/wiki)] [[Miniscope DAQ Firmware Wiki](https://github.com/Aharoni-Lab/Miniscope-DAQ-Cypress-firmware/wiki)]**
 
 **Miniscope-LFOV:**
@@ -25,3 +24,9 @@ The goal of this Wiki, and the Miniscope project in general, is to help advance 
 <li>Still uses only a single coaxial cable (down to 0.3mm in diameter) for power, communication, and data.</li>
 <li>New DAQ software</li>
 </ul>
+
+## How to build and use the Miniscope LFOV
+### 1) Getting familiar with this wiki and the Miniscope LFOV.
+### 2) Getting familiar with the Miniscope DAQ Software
+### 3) and 4) Getting familiar with the Miniscope DAQ Box
+### Additional Information
