@@ -25,6 +25,8 @@ The goal of this Wiki, and the Miniscope project in general, is to help advance 
 <li>New DAQ software</li>
 </ul>
 
+The Miniscope LFOV is the head-mounted miniature microscope part of the UCLA Miniscope imaging platform. The V4 Miniscope interfaces to a Miniscope DAQ Box through a thin, flexible 50Ohm coaxial cable. The Miniscope DAQ Box needs to be programmed with the V4 Miniscope DAQ firmware which can be found in the Built_Firmware folder of the Miniscope DAQ Firmware repository. The DAQ Box then connects to a Windows computer over USB3 and the computer needs to be running the Miniscope DAQ Software.
+
 ## How to build and use the Miniscope LFOV
 ### 1) Getting familiar with this wiki and the Miniscope LFOV.
 ### 2) Getting familiar with the Miniscope DAQ Software
