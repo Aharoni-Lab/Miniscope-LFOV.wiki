@@ -1,6 +1,6 @@
 We currently recommend using the following combination of packages for Miniscope analysis:
 
-* Image Registration: NoRMCorre or Dario Ringach's recursive image registration algorithm. NoRMCorre can correct for both local and global rigid motion while Dario's approach works just on a global level.
+* Image Registration: [NoRMCorre](https://github.com/flatironinstitute/NoRMCorre)or [Scanbox](https://scanbox.org/2014/03/20/recursive-image-alignment-and-statistics/). [CNMF-E](https://github.com/zhoupc/CNMF_E)can correct for both local and global rigid motion while Dario's approach works just on a global level.
 * Neuron segmentation and activity extraction: CNMF-E works extremely well for Miniscope imaging. It can denoise, demix, and deconvolve neural activity.
 * Tracking neurons across days: CellReg
 
