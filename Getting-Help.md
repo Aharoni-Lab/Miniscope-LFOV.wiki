@@ -4,4 +4,4 @@ If you have a question about the Minsicope platform, surgical procedures, analys
 
 For comments, suggestions, or issues relating to the MiniLFOV, Miniscope software, or Miniscope hardware, submit these on the appropriate Github repository.
 
-For keeping up to date on all things Miniscope, you can follow [MiniscopeTeam ](https://twitter.com/MiniscopeTeam) and [DanielBAharoni](https://twitter.com/DanielBAharoni) on Twitter.
+For keeping up to date on all things Miniscope, you can follow [MiniscopeTeam ](https://twitter.com/MiniscopeTeam), [DanielBAharoni](https://twitter.com/DanielBAharoni) and [Changliang Guo](https://twitter.com/home) on Twitter.
