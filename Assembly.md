@@ -7,7 +7,7 @@
 
 ### Step 2: Assemble Objective Module.
 <p align="center">
-  <img align="center" width="568" height="508" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Figure1-v27_obj.jpg">
+  <img align="center" width="379" height="339" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Figure1-v27_obj.jpg">
 </p>
 
 ### Step 3: Assemble Emission Module and Sensor Module.
