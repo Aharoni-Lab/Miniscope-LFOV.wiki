@@ -1,1 +1,1 @@
-# Tips Before Getting Started
+## Tips Before Getting Started
