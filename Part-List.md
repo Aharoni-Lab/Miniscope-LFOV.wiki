@@ -10,6 +10,9 @@ The 1.8-mm-WD objective module contains 3 achromatic lenses (#45-345, #49-656, #
 
 ### Emission Module body
 The emission module holds the excitation filter (4 × 4 × 1.1 mm, ET470/40x, Chroma), dichroic mirror (14 × 10 × 1 mm, T500spxr, Chroma), emission filter (10 × 10 × 1 mm, ET525/50m, Chroma), aspherical lens (#49-658, Edmund Optics), 3D printed lens holder, and concave lens (#45-019, Edmund Optics). 
+<p align="center">
+  <img align="center" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part2-DMEF_EWL_New_V6_4mmExF_RigidFlexPCB_LWD_08052021%20v2.png">
+</p>
 
 ### CMOS Module body
 The sensor module is designed for holding the electrowetting lens (Corning Arctic 58N, Varioptics/Corning) driven by an EWL driver (MAX14515, Maxim) and a 5MP monochrome CMOS image sensor (MT9P031, Onsemi)
