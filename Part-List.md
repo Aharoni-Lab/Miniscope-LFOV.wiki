@@ -21,6 +21,9 @@ The sensor module is designed for holding the electrowetting lens (Corning Arcti
 </p>
 
 ### Cover
+<p align="center">
+  <img align="center" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_V4_Part2-Cover_4-3Dprint_11252019%20v14.png">
+</p>
 
 ### Spacer
 
