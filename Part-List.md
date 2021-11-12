@@ -3,11 +3,18 @@
 The design files for the Miniscope housing and base plate can be found in the "[3D-Printed-Bodies_MiniLFOV](https://github.com/Aharoni-Lab/Miniscope-LFOV/tree/main/3D-Printed-Bodies_MiniLFOV)" folder of this repository. The files are saved as both Fusion 360 design files and as STL files. The bodies can be printed using the Formlabs Form3 printer and their black resin. These components have been designed to be modular, allowing researchers to swap them in and out depending on the features needed. Below is a description of these parts:
 
 ### Objective Module body
+The 1.8-mm-WD objective module contains 3 achromatic lenses (#45-345, #49-656, #45-092, Edmund Optics) and a 3D printed spacer.
 ### Emission Module body
+The emission module holds the excitation filter (4 × 4 × 1.1 mm, ET470/40x, Chroma), dichroic mirror (14 × 10 × 1 mm, T500spxr, Chroma), emission filter (10 × 10 × 1 mm, ET525/50m, Chroma), aspherical lens (#49-658, Edmund Optics), 3D printed lens holder, and concave lens (#45-019, Edmund Optics). 
 ### CMOS Module body
+The sensor module is designed for holding the electrowetting lens (Corning Arctic 58N, Varioptics/Corning) driven by an EWL driver (MAX14515, Maxim) and a 5MP monochrome CMOS image sensor (MT9P031, Onsemi)
 ### Cover
-### Spacer
-### Cable holder
-### Baseplate
-### Cap
 
+### Spacer
+3.5 mm tall spacer placed between L2-1 and L3-1
+### Cable holder
+Hold the cable
+### Baseplate
+The base plate provides a rigid mount on the animal's skull for the Miniscope to attach to. It uses two set screws (4-40 x 1/4") to fix the Miniscope in place while imaging. It is important that the fit between the base plate and Miniscope is a slip fit with minimal gap. When the Miniscope is locked in place, the corner opposite the set screw should not make contact with the base plate. Instead the 2 side walls on either side of the corner make contact between the Miniscope and base plate and provide stable support.
+### Cap
+Protective cap is used for protecting the GRIN lens and surgical region when not recording. 
