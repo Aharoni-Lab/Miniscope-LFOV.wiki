@@ -16,6 +16,9 @@ The emission module holds the excitation filter (4 × 4 × 1.1 mm, ET470/40x, Ch
 
 ### CMOS Module body
 The sensor module is designed for holding the electrowetting lens (Corning Arctic 58N, Varioptics/Corning) driven by an EWL driver (MAX14515, Maxim) and a 5MP monochrome CMOS image sensor (MT9P031, Onsemi)
+<p align="center">
+  <img align="center" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part3_ELens-Sensor_V11_V3_02132020_BiggerPocket4EWL%20v2.png">
+</p>
 
 ### Cover
 
