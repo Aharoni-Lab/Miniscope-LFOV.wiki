@@ -7,17 +7,23 @@ The 1.8-mm-WD objective module contains 3 achromatic lenses (#45-345, #49-656, #
 <p align="center">
   <img align="center" width="568" height="508" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Figure1-v27_obj.jpg">
 </p>
+
 ### Emission Module body
 The emission module holds the excitation filter (4 × 4 × 1.1 mm, ET470/40x, Chroma), dichroic mirror (14 × 10 × 1 mm, T500spxr, Chroma), emission filter (10 × 10 × 1 mm, ET525/50m, Chroma), aspherical lens (#49-658, Edmund Optics), 3D printed lens holder, and concave lens (#45-019, Edmund Optics). 
+
 ### CMOS Module body
 The sensor module is designed for holding the electrowetting lens (Corning Arctic 58N, Varioptics/Corning) driven by an EWL driver (MAX14515, Maxim) and a 5MP monochrome CMOS image sensor (MT9P031, Onsemi)
+
 ### Cover
 
 ### Spacer
+
 3.5 mm tall spacer placed between L2-1 and L3-1
 ### Cable holder
 Hold the cable
+
 ### Baseplate
 The base plate provides a rigid mount on the animal's skull for the Miniscope to attach to. It uses two set screws (4-40 x 1/4") to fix the Miniscope in place while imaging. It is important that the fit between the base plate and Miniscope is a slip fit with minimal gap. When the Miniscope is locked in place, the corner opposite the set screw should not make contact with the base plate. Instead the 2 side walls on either side of the corner make contact between the Miniscope and base plate and provide stable support.
+
 ### Cap
 Protective cap is used for protecting the GRIN lens and surgical region when not recording. 
