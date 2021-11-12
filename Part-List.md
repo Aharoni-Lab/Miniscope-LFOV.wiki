@@ -39,6 +39,12 @@ Hold the cable
 
 ### Baseplate
 The base plate provides a rigid mount on the animal's skull for the Miniscope to attach to. It uses two set screws (4-40 x 1/4") to fix the Miniscope in place while imaging. It is important that the fit between the base plate and Miniscope is a slip fit with minimal gap. When the Miniscope is locked in place, the corner opposite the set screw should not make contact with the base plate. Instead the 2 side walls on either side of the corner make contact between the Miniscope and base plate and provide stable support.
+<p align="center">
+  <img align="center" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Baseplate_New_09032021%20v3.png">
+</p>
 
 ### Cap
 Protective cap is used for protecting the GRIN lens and surgical region when not recording. 
+<p align="center">
+  <img align="center" width="615" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Cap_V2_03132020%20v2.png">
+</p>
