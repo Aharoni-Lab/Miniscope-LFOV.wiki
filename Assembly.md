@@ -6,7 +6,7 @@ The less curved side of a lens should face toward the side of light with the ste
 ## Assembly Steps
 
 ### Step 1: Visual inspection of parts.
-
+Inspect the Miniscope body parts and clean out any pieces of plastic/resin.
 
 ### Step 2: Assemble Objective Module.
 <p align="center">
