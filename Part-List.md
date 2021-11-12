@@ -5,7 +5,7 @@ The design files for the Miniscope housing and base plate can be found in the "[
 ### Objective Module body
 The 1.8-mm-WD objective module contains 3 achromatic lenses (#45-345, #49-656, #45-092, Edmund Optics) and a 3D printed spacer.
 <p align="center">
-  <img align="center" width="568" height="508" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Figure1-v27_obj.jpg">
+  <img align="center" width="568" height="508" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part1_Obj_New_V2-n300-910_3Dprinter_11262019%20v1.png">
 </p>
 
 ### Emission Module body
