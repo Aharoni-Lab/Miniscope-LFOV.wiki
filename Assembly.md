@@ -14,6 +14,7 @@ The less curved side of these lenses should both face down towards where the bra
   <img align="center" width="379" height="339" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Assembly_V3_Obj.jpg">
 </p>
 By mix and matching the focal lengths of these lenses, you are able to choose a range of working distances and field-of-view sizes. More information on this can be found on the [Lens Configuration](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Lens-Configurations) page.
+
 ### Step 3: Assemble Emission Module and Sensor Module.
 <p align="center">
   <img align="center" width="599" height="328" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Assembly_V3_Emission.jpg">
