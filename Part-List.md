@@ -26,10 +26,16 @@ The sensor module is designed for holding the electrowetting lens (Corning Arcti
 </p>
 
 ### Spacer
+<p align="center">
+  <img align="center" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part1_Obj_New_V1_p2_06242019%20v11.png">
+</p>
 
 3.5 mm tall spacer placed between L2-1 and L3-1
 ### Cable holder
 Hold the cable
+<p align="center">
+  <img align="center" width="615" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Cable-Cover_New_V2_03092020%20v4.png">
+</p>
 
 ### Baseplate
 The base plate provides a rigid mount on the animal's skull for the Miniscope to attach to. It uses two set screws (4-40 x 1/4") to fix the Miniscope in place while imaging. It is important that the fit between the base plate and Miniscope is a slip fit with minimal gap. When the Miniscope is locked in place, the corner opposite the set screw should not make contact with the base plate. Instead the 2 side walls on either side of the corner make contact between the Miniscope and base plate and provide stable support.
