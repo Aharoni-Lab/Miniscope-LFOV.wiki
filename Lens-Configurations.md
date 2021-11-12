@@ -39,3 +39,35 @@ The MiniLFOV's working distance (distance between the bottom of the Miniscope an
 ## Lens Configuration 2
 * Field-of-View: 3.6mm x 2.7mm diameter
 * Working Distance: 3.5 mm +/-150um
+
+
+<table role="table">
+<thead>
+<tr>
+<th>Lens Number</th>
+<th>Vendor</th>
+<th>Part Number</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Edmund Optics</td>
+<td><a href="https://www.edmundoptics.com/p/3mm-dia-x-6mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5580/" rel="nofollow">45-089</a></td>
+<td>3mm diameter, 6mm FL achromat used in the objective module</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Edmund Optics</td>
+<td><a href="https://www.edmundoptics.com/p/3mm-dia-x-6mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5580/" rel="nofollow">45-089</a></td>
+<td>3mm diameter, 6mm FL achromat used in the objective module</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Edmund Optics</td>
+<td><a href="https://www.edmundoptics.com/p/4mm-dia-x-10mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/18408/" rel="nofollow">63-691</a></td>
+<td>4mm diameter, 10mm FL achromat used in the emission module</td>
+</tr>
+</tbody>
+</table>
