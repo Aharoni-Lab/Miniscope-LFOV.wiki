@@ -5,6 +5,7 @@ The MiniLFOV's working distance (distance between the bottom of the Miniscope an
 * Field-of-View: 3.1mm x 2.3mm diameter
 * Working Distance: 1.9 mm +/-150um
 
+
 <tbody>
 <tr>
 <td>1</td>
@@ -26,7 +27,6 @@ The MiniLFOV's working distance (distance between the bottom of the Miniscope an
 </tr>
 </tbody>
 </table>
-
 ## Lens Configuration 2
 * Field-of-View: 3.6mm x 2.7mm diameter
 * Working Distance: 3.5 mm +/-150um
