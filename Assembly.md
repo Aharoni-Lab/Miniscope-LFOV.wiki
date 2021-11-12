@@ -9,6 +9,7 @@ The less curved side of a lens should face toward the side of light with the ste
 Inspect the Miniscope body parts and clean out any pieces of plastic/resin.
 
 ### Step 2: Assemble Objective Module.
+The less curved side of these lenses should both face down towards where the brain will end up being. We usually set each lens on filter paper on a table and then press the Objective Module onto the lens.
 <p align="center">
   <img align="center" width="379" height="339" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Assembly_V3_Obj.jpg">
 </p>
