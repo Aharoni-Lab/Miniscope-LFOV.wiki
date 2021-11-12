@@ -1,5 +1,8 @@
 ## Tips Before Getting Started
-
+Keep lenses, filters, and imaging sensor as clean as possible. Use lint free filter paper or Kimwipes for cleaning if needed. Optical surfaces closer to the image and object planes are the most critical to keep clean.
+Try not to kink the flexibly portions of the Rigid-Flex PCB. All bends should be smooth and gentle.
+The coated side of filters and dichroics should always face towards incoming light.
+The less curved side of a lens should face toward the side of light with the steeper angle. For the MiniLFOV, this means the flatter side of the lenses in the Objective Module should face toward the brain and the tube lens inside the Emission Module should face toward the imaging sensor.
 ## Assembly Steps
 
 ### Step 1: Visual inspection of parts.
