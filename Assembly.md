@@ -17,6 +17,9 @@ The less curved side of these lenses should both face down towards where the bra
 By mix and matching the focal lengths of these lenses, you are able to choose a range of working distances and field-of-view sizes. More information on this can be found on the [Lens Configurations](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Lens-Configurations) page.
 
 ### Step 3: Assemble Emission Module and Sensor Module.
+The less curved side of this lens should be facing up toward the opening for the imaging sensor.
+If this lens is flipped around you will still be able to image but you will have noticeably more distortion in your image.
+
 <p align="center">
   <img align="center" width="599" height="328" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Assembly_V3_Emission.jpg">
 </p>
