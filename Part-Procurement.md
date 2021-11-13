@@ -185,3 +185,4 @@ To adjust the focus on the Miniscope from software, the MiniLFOV uses an electro
 </table>
 
 ### Individual Components: Optical Filters
+You will need to get 3 optical filters for the MiniLFOV. These are standard GCaMP/GFP filters but they need to be diced to a small, custom size. We recommend getting these lenses from Chroma as they are very familiar with the Miniscope project and often keep these custom diced filters in stock. You can also ask Chroma to dice most of the filters they sell if you want to image other wavelengths.
