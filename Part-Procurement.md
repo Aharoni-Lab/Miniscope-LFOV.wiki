@@ -1,1 +1,1 @@
-Part Procurement
+In this repository we have included everything you need to source, fabricate, and assembled V4 Miniscope however you choose. While much of the system can be built with off the shelf commercial component, it also requires custom Miniscope body parts and a custom Rigid-Flex PCB. Below is a part procurement guide that outlines possible options for sourcing all the necessary Miniscope parts listed in the Parts List page on this wiki.
