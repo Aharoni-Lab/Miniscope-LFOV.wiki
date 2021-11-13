@@ -53,6 +53,7 @@ Protective cap is used for protecting the GRIN lens and surgical region when not
   <img align="right" width="615" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Cap_V2_03132020%20v2.png">
 </p>
 
+
 ## Rigid-Flex PCB
 The Rigid-Flex PCB holds all the on-board electronics needed for the MiniLFOV. It contains a U.FL coax connector, voltage regulators, serializer, CMOS imaging sensor, BNO055 head orientation sensor, excitation LED and driver, and electrowetting lens driver. If you need to do any soldering rework on this board, it should be baked at 120 degrees C for at least 2 hours before hand.
 
