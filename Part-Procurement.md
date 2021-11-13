@@ -6,3 +6,4 @@ A Note on the Open-Source Nature of the Miniscope Project: With the Miniscope pr
 
 # Part Procurement Guide
 By the time you reach the end of this guide, you will have ordered or purchased everything needed to assemble and use a MiniLFOV. You should cross-reference the [Part List](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Part-List) page as there likely is some complimentary information there.
+## Computer
