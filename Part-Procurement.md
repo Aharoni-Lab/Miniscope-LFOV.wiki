@@ -42,3 +42,34 @@ This repository contains the KiCad design files, gerbers, BOM, and pick and plac
 
 ### Individual Components: Miniscope Module Bodies
 The Miniscope body is composed of:
+
+<table role="table">
+<thead>
+<tr>
+<th>Lens Number</th>
+<th>Vendor</th>
+<th>Part Number</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Edmund Optics</td>
+<td><a href="https://www.edmundoptics.com/p/625mm-dia-x-60mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5815/" rel="nofollow">45-345</a></td>
+<td>6.25mm diameter, 60mm FL achromat used in the objective module</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Edmund Optics</td>
+<td><a href="https://www.edmundoptics.com/p/9mm-diameter-x-12mm-efl-aspherized-achromatic-lens/10162/" rel="nofollow">49-656</a></td>
+<td>9mm diameter, 12mm FL aspherized achromat used in the objective module</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Edmund Optics</td>
+<td><a href="https://www.edmundoptics.com/p/9mm-dia-x-27mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5583/" rel="nofollow">45-092</a></td>
+<td>9mm diameter, 27mm FL achromat used in the objective module</td>
+</tr>
+</tbody>
+</table>
