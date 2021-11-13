@@ -33,3 +33,5 @@ We have be working with the Open Ephys Production Site (OEPS) to put together a 
 We would highly recommend this option as the Assembly Kit has the backing of OEPS, you will be supporting open-source distribution, you only need to go to one vendor for everything needed, and the components in the kit have been vetted by the Miniscope Team.
 
 If instead, you want to acquire each individual component separately, follow the guide below.
+
+**If you want to procure MiniLFOV components individually, see below:**
