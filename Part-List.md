@@ -48,10 +48,11 @@ The base plate provides a rigid mount on the animal's skull for the Miniscope to
 </p>
 
 ### Cap
+<p align="center">
 Protective cap is used for protecting the GRIN lens and surgical region when not recording. 
-<p align="right">
-  <img align="right" width="615" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Cap_V2_03132020%20v2.png">
 </p>
+<img align="right" width="615" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Cap_V2_03132020%20v2.png">
+
 
 
 ## Rigid-Flex PCB
