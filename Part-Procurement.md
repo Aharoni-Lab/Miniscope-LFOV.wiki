@@ -164,6 +164,7 @@ We have tested the MiniLFOV using lenses from Edmund Optics. Below is the standa
 </tbody>
 </table>
 ### Individual Components: Electrowetting Lens
+To adjust the focus on the Miniscope from software, the MiniLFOV uses an electrowetting lens from Varioptics/Corning. For largish quantities (20+) you can contact Varioptics directly and request part number "Corning Arctic 58N".
 <table role="table">
 <thead>
 <tr>
@@ -176,7 +177,7 @@ We have tested the MiniLFOV using lenses from Edmund Optics. Below is the standa
 <tbody>
 <tr>
 <td>1</td>
-<td>Edmund Optics</td>
+<td>Varioptics/Corning</td>
 <td><a href="https://www.edmundoptics.com/p/625mm-dia-x-60mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5815/" rel="nofollow">45-345</a></td>
 <td>6.25mm diameter, 60mm FL achromat used in the objective module</td>
 </tr>
