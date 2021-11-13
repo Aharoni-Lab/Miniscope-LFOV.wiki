@@ -36,3 +36,6 @@ If instead, you want to acquire each individual component separately, follow the
 
 **If you want to procure MiniLFOV components individually, see below:**
 ### Individual Components: Rigid-Flex PCB
+The Rigid-Flex PCB of the MiniLFOV is definitely the most difficult item to source for the system. We are working on finding distribution sources that will keep this PCB in stock at reasonable pricing and expect the PCB to start to become available in 2022.
+
+This repository contains the KiCad design files, gerbers, BOM, and pick and place files if you want to get the Rigid-Flex PCB fabricated and assembled yourself. More information on its specifications can be found on the [Rigid Flex PCB](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Rigid-Flex-PCB) page.
