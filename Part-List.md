@@ -141,6 +141,9 @@ Three achromatic lenses make up the majority of the optical imaging path. Three 
 
 ### Individual Components: Electrowetting Lens
 The electrowetting lens (EWL) provides electronic focal length adjustment controllable through the Miniscope DAQ Software. The range of focal length adjustment depends on the other optics used in the optical path. When using the standard MiniLFOV optical configuration, this EWL provides +/-150um of adjustment. The EWL can be purchased from multiple vendors.
+<p align="center">
+  <img align="center" width="488" height="365" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Baseplate_New_09032021%20v3.png">
+</p>
 
 * Manufacturer: Corning (Varioptics)
 * Part Number: Corning Arctic 58N
