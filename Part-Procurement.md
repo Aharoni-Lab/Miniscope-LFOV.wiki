@@ -15,3 +15,5 @@ Requirements and suggestions:
 * The number of cores/threads needed to run the Miniscope Software will depend on the number of devices you plan on streaming data from and the data compression you plan on using. For light loads, a mid-priced laptop or better should be fine.
 * In the past, we had generally used MacBook Pro's running Windows through Bootcamp for Miniscope acquisition but we have noticed that a specific configuration of Bootcamp + Windows does not play well with the new Miniscope DAQ Software. Therefore we suggest currently staying away from Mac's running Windows.
 * If you do not need portability in your computer, a standard desktop should be able to handle the Miniscope Software without issue.
+
+## Miniscope DAQ PCB/Box
