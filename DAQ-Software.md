@@ -1,4 +1,4 @@
-The newest version of the Miniscope DAQ software can be found at the [Miniscope-DAQ-QT-Software](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software). It is compatible with the previous V3 Miniscope as well as the current V4 Miniscope.
+The newest version of the Miniscope DAQ software can be found at the [Miniscope-DAQ-QT-Software](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software). It is compatible with the previous V3 Miniscope as well as V4 Miniscope.
 
 Make sure to check out the [Miniscope DAQ Software Wiki](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/wiki) as well.
 
