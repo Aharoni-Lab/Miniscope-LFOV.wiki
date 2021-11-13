@@ -26,13 +26,9 @@ If this lens is flipped around you will still be able to image but you will have
 
 ### Step 4: Screw Modules together.
 The objective module, emission module, sensor module and the circuits module are assembled by 12 (S6-S17) M1 thread-forming screws (96817a704, McMaster-Carr), and 8 (S1-S5, S18-S20) 18-8 stainless steel socket head screws (0-80 Thread Size, 92196A052, McMaster-Carr).
-
+<br clear="all">
   <img align="right" width="354" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Assembly_V3_Step1.jpg">
-
-
   <img align="right" width="354" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Assembly_V3_Step2.jpg">
-
   <img align="right" width="354" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Assembly_V3_Step3.jpg">
-
   <img align="right" width="483" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Assembly_V3_Step4.jpg">
 
