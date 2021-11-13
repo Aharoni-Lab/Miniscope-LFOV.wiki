@@ -54,17 +54,37 @@ The Miniscope body is composed of:
 <tbody>
 <tr>
 <td>1</td>
-<td>Objective Module</td>
+<td>Objective Module Body</td>
 <td>resin</td>
 </tr>
 <tr>
 <td>1</td>
-<td>Objective Module</td>
+<td>Emission Module Body</td>
 <td>resin</td>
 </tr>
 <tr>
 <td>1</td>
-<td>Objective Module</td>
+<td>Sensor Module Body</td>
+<td>resin</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Cover</td>
+<td>resin</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Spacer</td>
+<td>resin</td>
+</tr>
+<tr>
+<td>1</td>
+<td>L5 Holder</td>
+<td>resin</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Cable Holder</td>
 <td>resin</td>
 </tr>
 </tbody>
