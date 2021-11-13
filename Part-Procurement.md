@@ -118,3 +118,4 @@ Fusion and .STL files are included in this repository. It you get these machined
 3D Printing Options: We have had decent success 3D printing them on a Formlabs Form3 printer using their black resin.
 
 ### Individual Components: Glass Lenses
+We have tested the MiniLFOV using lenses from Edmund Optics. Below is the standard optical stack for the MiniLFOV. It will result in 3.1 X 2.3 mm field-of-view diameter and 1.9mm working distance. For other lens stack options visit the [Lens Configurations](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Lens-Configurations) page.
