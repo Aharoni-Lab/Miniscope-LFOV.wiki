@@ -10,7 +10,7 @@ By the time you reach the end of this guide, you will have ordered or purchased 
 ## Computer
 Requirements and suggestions:
 
-* Currently the Miniscope DAQ Software runs on Windows and Linux. The software has been written in QT and uses OpenCV, therefore it likely can be built for other operating systems without too much effort.
+* Currently the [Miniscope DAQ Software](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software) runs on Windows and Linux. The software has been written in QT and uses OpenCV, therefore it likely can be built for other operating systems without too much effort.
 * Requires a USB3 port
 * The number of cores/threads needed to run the Miniscope Software will depend on the number of devices you plan on streaming data from and the data compression you plan on using. For light loads, a mid-priced laptop or better should be fine.
 * In the past, we had generally used MacBook Pro's running Windows through Bootcamp for Miniscope acquisition but we have noticed that a specific configuration of Bootcamp + Windows does not play well with the new Miniscope DAQ Software. Therefore we suggest currently staying away from Mac's running Windows.
