@@ -140,7 +140,12 @@ Three achromatic lenses make up the majority of the optical imaging path. Three 
 </table>
 
 ### Individual Components: Electrowetting Lens
-To adjust the focus on the Miniscope from software, the MiniLFOV uses an electrowetting lens from Varioptics/Corning. For largish quantities (20+) you can contact Varioptics directly and request part number "Corning Arctic 58N".
+The electrowetting lens (EWL) provides electronic focal length adjustment controllable through the Miniscope DAQ Software. The range of focal length adjustment depends on the other optics used in the optical path. When using the standard MiniLFOV optical configuration, this EWL provides +/-150um of adjustment. The EWL can be purchased from multiple vendors.
+
+* Manufacturer: Corning (Varioptics)
+* Part Number: Corning Arctic 58N
+* Description: The A-58N lens is designed specifically for variable focus products needing a large clear aperture and high optical quality; such as optical instruments for life sciences, ophthalmology, scientific instruments, and microscopes. The new large aperture lens features 15 diopters of dynamic range, 7 cm focus ability, and offers the same low power consumption, high shock resistance, and fast-focus ability 
+
 <table role="table">
 <thead>
 <tr>
