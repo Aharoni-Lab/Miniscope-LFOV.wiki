@@ -89,3 +89,31 @@ The Miniscope body is composed of:
 </tr>
 </tbody>
 </table>
+
+In addition you will need MiniLFOV baseplates for mounting the Miniscope to the animal's skull. 
+<table role="table">
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Part Name</th>
+<th>Material</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Baseplate</td>
+<td>resin</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Protective Cap</td>
+<td>resin</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Sensor Module Body</td>
+<td>resin</td>
+</tr>
+</tbody>
+</table>
