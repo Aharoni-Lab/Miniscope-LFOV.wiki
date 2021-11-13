@@ -80,3 +80,5 @@ TThe dichroic is a 14mm x 10mm x 1mm filter used to reflect short, excitation wa
 * Vendor: Chroma
 * Part Number: ET500spxr
 * Note: Diced to 14mm x 10mm in size
+
+## Lenses
