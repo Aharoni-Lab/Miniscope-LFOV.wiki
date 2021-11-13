@@ -54,19 +54,19 @@ The MiniLFOV's working distance (distance between the bottom of the Miniscope an
 <tr>
 <td>1</td>
 <td>Edmund Optics</td>
-<td><a href="https://www.edmundoptics.com/p/3mm-dia-x-6mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5580/" rel="nofollow">45-089</a></td>
-<td>3mm diameter, 6mm FL achromat used in the objective module</td>
+<td><a href="https://www.edmundoptics.com/p/625mm-dia-x-60mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5815/" rel="nofollow">45-345</a></td>
+<td>6.25mm diameter, 60mm FL achromat used in the objective module</td>
 </tr>
 <tr>
 <td>2</td>
 <td>Edmund Optics</td>
-<td><a href="https://www.edmundoptics.com/p/3mm-dia-x-6mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5580/" rel="nofollow">45-089</a></td>
-<td>3mm diameter, 6mm FL achromat used in the objective module</td>
+<td><a href="https://www.edmundoptics.com/p/9mm-diameter-x-18mm-efl-aspherized-achromatic-lens/10163/" rel="nofollow">49-657</a></td>
+<td>9mm diameter, 18mm FL aspherized achromat used in the objective module</td>
 </tr>
 <tr>
 <td>3</td>
 <td>Edmund Optics</td>
-<td><a href="https://www.edmundoptics.com/p/4mm-dia-x-10mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/18408/" rel="nofollow">63-691</a></td>
+<td><a href="https://www.edmundoptics.com/p/4mm-dia-x-10mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/18408/" rel="nofollow">45-264</a></td>
 <td>4mm diameter, 10mm FL achromat used in the emission module</td>
 </tr>
 </tbody>
