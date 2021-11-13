@@ -205,4 +205,34 @@ You will also need a side mount SMA connector:
 Vendor: Digikey Part Number: CONSMA013.062-ND
 
 ## Other Items
-### Other Items
+### Screws
+<table role="table">
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Vendor</th>
+<th>Part Number</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12</td>
+<td>McMaster-Carr</td>
+<td>96817a704</td>
+<td>M1 thread-forming screws</td>
+</tr>
+<tr>
+<td>8</td>
+<td>McMaster-Carr</td>
+<td>92196A052</td>
+<td>18-8 Stainless Steel Socket Head Screw, 0-80 Thread Size</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Thorlabs</td>
+<td>SS4S025</td>
+<td>4-40 Stainless Steel Setscrew, 1/4" Long</td>
+</tr>
+</tbody>
+</table>
