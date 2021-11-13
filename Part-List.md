@@ -88,8 +88,10 @@ TThe dichroic is a 14mm x 10mm x 1mm filter used to reflect short, excitation wa
 ## Lenses
 ### Achromatic Lenses
 Three achromatic lenses make up the majority of the optical imaging path. Three achromatic lenses L1 (d=6.25 mm, focal length=60 mm, #45-345, Edmund Optics), L2-1 (d=9 mm, focal length=12 mm, #49-656, Edmund Optics), and L3-1 (d=9 mm, focal length=27 mm, #45-092, Edmund Optics) are used to build the 1.8-mm-WD objective module with a 3.5 mm tall spacer placed between L2-1 and L3-1. One aspherical lens (d=12.5 mm, focal length=14 mm, #49-658, Edmund Optics) and a concave lens (d=12 mm, focal length=-48 mm, #45-019, Edmund Optics) with a lens holder are placed into the emission module body to form the tube lens of the MiniLFOV. For more information on that visit the Lens Configurations page. Below outlines the standard configuration which achieves single cell resolution, ~3.1mm X 2.3mm diameter FOV, and 1.9mm working distance:
-<img align="right" width="308" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/step_45019%20v1%20v1.png">
 <img align="right" width="308" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/step_49658%20v1%20v1.png">
 <img align="right" width="221" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/step_45092%20v1%20v1.png">
 <img align="right" width="221" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/step_49656%20v1%20v1.png">
 <img align="right" width="154" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/step_45345%20v2.png">
+
+### Concave Lenses
+<img align="right" width="308" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/step_45019%20v1%20v1.png">
