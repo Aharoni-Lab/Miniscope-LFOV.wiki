@@ -217,3 +217,29 @@ You will need to get 3 optical filters for the MiniLFOV. These are standard GCaM
 </tbody>
 </table>
 Contact Dick Steward (<a href="mailto:dstewart@chroma.com">dstewart@chroma.com</a>) to get a quote from Chroma.
+### Individual Components: Coaxial Cable and Connectors
+Any 50ohm coaxial cable will work with the Miniscope system but we recommend using a thin flexible coax cable. It is also important to note, the thinner the coax cable the shorter the maximum cable length can be. This is due to two things, thinner cables have a higher resistivity which causes a larger voltage drop across the cable and thinner cables have more signal attenuation at high frequencies.
+<table role="table">
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Vendor</th>
+<th>Part Number</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>~10ft</td>
+<td>Cooner Wire</td>
+<td>CW2040-3650SR</td>
+<td>This is our recommended coax cable. It is 1.1mm in diameter and both strong and flexible</td>
+</tr>
+<tr>
+<td>~5ft</td>
+<td>Mouser</td>
+<td>538-50MCX-37</td>
+<td>This is an extremely thin coax cable. Generally it will work up to about 5ft in length.</td>
+</tr>
+</tbody>
+</table>
