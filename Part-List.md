@@ -64,3 +64,11 @@ The excitation filter is a 4mm x 4mm x 1.1mm band-pass optical filter used to na
 * Vendor: Chroma
 * Part Number: ET470/40x
 * Note: Diced to 4mm x 4mm in size
+
+### Emission Filter
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/raw/master/img/Componets/Filter_4mmx4mm_Excitation.PNG">
+The emission filter is a 10mm x 10mm x 1mm long-pass or band-pass optical filter used to block out any remaining excitation light from the imaging sensor. For imaging GCaMP's fluorescence we suggest using:
+
+Vendor: Chroma
+Part Number: ET525/50m
+Note: Diced to 10mm x 10mm in size
