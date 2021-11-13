@@ -236,3 +236,10 @@ Vendor: Digikey Part Number: CONSMA013.062-ND
 </tr>
 </tbody>
 </table>
+
+## Additional Tools
+T2 Torx Screw Driver for M1 thread-forming screws:
+
+* Vendor: McMaster
+* Part Number: 52995A24
+Filter paper or Kim Wipes
