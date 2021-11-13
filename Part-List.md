@@ -138,6 +138,7 @@ Three achromatic lenses make up the majority of the optical imaging path. Three 
 </tr>
 </tbody>
 </table>
+
 ### Individual Components: Electrowetting Lens
 To adjust the focus on the Miniscope from software, the MiniLFOV uses an electrowetting lens from Varioptics/Corning. For largish quantities (20+) you can contact Varioptics directly and request part number "Corning Arctic 58N".
 <table role="table">
