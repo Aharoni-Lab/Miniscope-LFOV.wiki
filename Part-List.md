@@ -8,7 +8,7 @@ The design files for the Miniscope housing and base plate can be found in the "[
 </p>
 
 The 1.8-mm-WD objective module contains 3 achromatic lenses (#45-345, #49-656, #45-092, Edmund Optics) and a 3D printed spacer.
-
+<br clear="all">
 
 ### Emission Module body
 <p align="right">
