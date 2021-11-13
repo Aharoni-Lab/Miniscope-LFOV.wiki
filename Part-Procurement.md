@@ -46,18 +46,17 @@ The Miniscope body is composed of:
 <table role="table">
 <thead>
 <tr>
-<th>Lens Number</th>
-<th>Vendor</th>
-<th>Part Number</th>
-<th>Description</th>
+<th>Quantity</th>
+<th>Part Name</th>
+<th>Material</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>Edmund Optics</td>
-<td><a href="https://www.edmundoptics.com/p/625mm-dia-x-60mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5815/" rel="nofollow">45-345</a></td>
-<td>6.25mm diameter, 60mm FL achromat used in the objective module</td>
+<td>1</td>
+<td>Objective Module</td>
+<td>resin</td>
 </tr>
 <tr>
 <td>2</td>
