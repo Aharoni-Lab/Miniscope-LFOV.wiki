@@ -101,7 +101,7 @@ Three achromatic lenses make up the majority of the optical imaging path. Three 
 <br clear="all">
 
 ### Concave Lenses
-<img align="right" width="300" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/step_45019%20v1%20v1.png">
+<img align="right" width="250" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/step_45019%20v1%20v1.png">
 <p>Three achromatic lenses make up the majority of the optical imaging path. Two of these lenses are 3mm diameter lenses and sit in the Objective Module, the third is a 4mm lens in the Emission Module and acts as a focusing tube lens. By mix and matching the focal lengths of the two lenses in the Objective Module, a range of working distances and fields-of-view can be achieved. For more information on that visit the <a class="internal present" href="/Aharoni-Lab/Miniscope-v4/wiki/Lens-Configurations">Lens Configurations</a> page. Below outlines the standard configuration which achieves single cell resolution, ~1mm diameter FOV, and ~1mm working distance:</p>
 
 <table role="table">
