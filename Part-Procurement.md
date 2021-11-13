@@ -256,22 +256,22 @@ Any 50ohm coaxial cable will work with the Miniscope system but we recommend usi
 </thead>
 <tbody>
 <tr>
-<td>1</td>
-<td>Chroma</td>
-<td>ET470/40x</td>
-<td>4mm x 4mm x 1.1mm excitation filter. Make sure to say this size in the request</td>
+<td>12</td>
+<td>McMaster-Carr</td>
+<td>96817a704</td>
+<td>M1 thread-forming screws</td>
 </tr>
 <tr>
-<td>1</td>
-<td>Chroma</td>
-<td>ET525/50m</td>
-<td>10mm x 10mm x 1mm emission filter. Make sure to say this size in the request</td>
+<td>8</td>
+<td>McMaster-Carr</td>
+<td>92196A052</td>
+<td>18-8 Stainless Steel Socket Head Screw, 0-80 Thread Size</td>
 </tr>
 <tr>
-<td>1</td>
-<td>Chroma</td>
-<td>T500spxr</td>
-<td>14mm x 10mm x 1mm dichroic filter. Make sure to say this size in the request</td>
+<td>2</td>
+<td>Thorlabs</td>
+<td>SS4S025</td>
+<td>4-40 Stainless Steel Setscrew, 1/4" Long</td>
 </tr>
 </tbody>
 </table>
