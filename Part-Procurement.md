@@ -35,3 +35,4 @@ We would highly recommend this option as the Assembly Kit has the backing of OEP
 If instead, you want to acquire each individual component separately, follow the guide below.
 
 **If you want to procure MiniLFOV components individually, see below:**
+### Individual Components: Rigid-Flex PCB
