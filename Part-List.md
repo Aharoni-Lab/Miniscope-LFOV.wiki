@@ -187,7 +187,7 @@ For thinner cabling, mouser sells a 0.3mm diameter Molex coax cable that works w
 
 ### Hirose U.FL Connector
 <p align="right">
-  <img align="right" width="244" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/Hirose_U_FL_Connector.PNG">
+  <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/Hirose_U_FL_Connector.PNG">
 </p>
 The Rigid-Flex PCB has been designed to accept both a directly solder coax cable as well as a Hirose U.FL miniature coax connector. Since Rigid-Flex PCBs often need to be baked at 120 degrees C for a few hours before doing any soldering on them, we highly recommend using a connectorized coax cable instead of directly soldering one to the PCB. The advantage is a connectorized cable can be swapped out quickly if damaged. It is important to use the Hirose version of a U.FL connector as other manufacturers' connectors seem to not fit as snugly.
 
