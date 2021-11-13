@@ -114,3 +114,5 @@ In addition you will need MiniLFOV baseplates for mounting the Miniscope to the 
 </table>
 
 Fusion and .STL files are included in this repository. It you get these machined yourself, you need to make sure the fit of the 3mm and 4mm lenses are a press-fit. You also need to make sure the base plate fit is a slip-fit.
+
+3D Printing Options: We have had decent success 3D printing them on a Formlabs Form3 printer using their black resin.
