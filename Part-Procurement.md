@@ -183,3 +183,5 @@ To adjust the focus on the Miniscope from software, the MiniLFOV uses an electro
 </tr>
 </tbody>
 </table>
+
+### Individual Components: Optical Filters
