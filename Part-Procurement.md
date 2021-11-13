@@ -28,3 +28,8 @@ Most users do not have a need to modify the DAQ and would prefer directly purcha
 
 ## MiniLFOV Components
 ### Fully Assembled MiniLFOVs and Assembly Kit Options
+We have be working with the Open Ephys Production Site (OEPS) to put together a MiniFLOV Assembly Kit that contains everything you need to build a MiniLFOV. Importantly, all components in this Assembly Kit are initially vetted by the Miniscope Team and fully validated and tested by OEPS. They have put in great effort to keeping the cost of the Assembly Kit down while still being able to back the Kits with part replacement and support.
+
+We would highly recommend this option as the Assembly Kit has the backing of OEPS, you will be supporting open-source distribution, you only need to go to one vendor for everything needed, and the components in the kit have been vetted by the Miniscope Team.
+
+If instead, you want to acquire each individual component separately, follow the guide below.
