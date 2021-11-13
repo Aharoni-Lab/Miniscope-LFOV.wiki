@@ -55,3 +55,4 @@ The Rigid-Flex PCB holds all the on-board electronics needed for the MiniLFOV. I
 The KiCad, BOM, gerbers, and Pick and Place files are provided in this repository. More details can be found on the [Rigid Flex PCB](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Rigid-Flex-PCB) page.
 
 ## Optical Filters
+The majority of the documentation for the MiniLFOV is centered around imaging neural activity using GCaMP. That being said, by swapping out the LED and filter set, the Miniscope is capable of imaging most fluorophores. Most filter manufacturers can dice any of their filters to custom sizes, just remember the standard MiniLFOV design was designed to work with 1mm thick filters. Thinner or thicker filters might require additional modification.
