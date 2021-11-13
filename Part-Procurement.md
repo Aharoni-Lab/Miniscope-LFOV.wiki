@@ -138,16 +138,28 @@ We have tested the MiniLFOV using lenses from Edmund Optics. Below is the standa
 <td>6.25mm diameter, 60mm FL achromat used in the objective module</td>
 </tr>
 <tr>
-<td>2</td>
+<td>1</td>
 <td>Edmund Optics</td>
 <td><a href="https://www.edmundoptics.com/p/9mm-diameter-x-12mm-efl-aspherized-achromatic-lens/10162/" rel="nofollow">49-656</a></td>
 <td>9mm diameter, 12mm FL aspherized achromat used in the objective module</td>
 </tr>
 <tr>
-<td>3</td>
+<td>1</td>
 <td>Edmund Optics</td>
 <td><a href="https://www.edmundoptics.com/p/9mm-dia-x-27mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5583/" rel="nofollow">45-092</a></td>
 <td>9mm diameter, 27mm FL achromat used in the objective module</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Edmund Optics</td>
+<td><a href="https://www.edmundoptics.com/p/125mm-diameter-x-14mm-efl-aspherized-achromatic-lens/10164/ " rel="nofollow">49-658</a></td>
+<td>12.5mm diameter, 14mm FL aspherized achromat used in the emissioin module</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Edmund Optics</td>
+<td><a href="https://www.edmundoptics.com/p/120mm-diameter-x48-fl-mgfsub2sub-coated-plano-concave-lens/5531/ " rel="nofollow">45-019</a></td>
+<td>12.0mm diameter, -48mm MgF2 Coated, Plano-Concave Lens used in the emission module</td>
 </tr>
 </tbody>
 </table>
