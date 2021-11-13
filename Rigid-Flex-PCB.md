@@ -5,7 +5,7 @@ The V4 Miniscope electronics are all housed on a single Rigid-Flex PCB. KiCad, B
 
 * Total layers: 6
 * Flex layers: 2 (layers 3 and 4)
-* Size: 22mm x 50.5mm
+* Size: 40mm x 65mm
 * Overall PCB thickness: ~0.8mm
 * FlexPC thickness: ~0.15mm
 * Trace/space: 4/4mil
