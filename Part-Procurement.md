@@ -25,3 +25,6 @@ Most users do not have a need to modify the DAQ and would prefer directly purcha
 
 [Updated Minsicope DAQ from OEPS](https://open-ephys.org/miniscope-daqs). This is our preferred DAQ as it comes with a few additional improvements over the Miniscope DAQ v3.2. These improvements can be found on the OEPS site.
 [Miniscope DAQ PCB from LabMaker](https://www.labmaker.org/products/daq-pcb). LabMaker also sells a Miniscope DAQ in a box for substantially more. We suggest only getting the assembled and tested PCB from them and find a Miniscope DAQ box elsewhere. One place to get a 3D printed DAQ box is [here](https://www.shapeways.com/product/W36FP33SB/daq-box-fpd-linkv3-2).
+
+## MiniLFOV Components
+### Fully Assembled MiniLFOVs and Assembly Kit Options
