@@ -54,3 +54,4 @@ The Rigid-Flex PCB holds all the on-board electronics needed for the MiniLFOV. I
 
 The KiCad, BOM, gerbers, and Pick and Place files are provided in this repository. More details can be found on the [Rigid Flex PCB](https://github.com/Aharoni-Lab/Miniscope-LFOV/wiki/Rigid-Flex-PCB) page.
 
+## Optical Filters
