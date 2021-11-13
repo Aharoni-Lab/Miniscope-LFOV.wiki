@@ -74,7 +74,7 @@ The emission filter is a 10mm x 10mm x 1mm long-pass or band-pass optical filter
 * Note: Diced to 10mm x 10mm in size
 
 ### Dichroic
-<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/raw/master/img/Componets/Filter_4mmx4mm_Emission.PNG">
+<img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/raw/master/img/Componets/Filter_4mmx6mm_Dichroic.PNG">
 TThe dichroic is a 14mm x 10mm x 1mm filter used to reflect short, excitation wavelengths and pass longer, emission wavelengths. For imaging GCaMP's fluorescence we suggest using:
 
 * Vendor: Chroma
