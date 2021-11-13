@@ -19,3 +19,6 @@ The V4 Miniscope electronics are all housed on a single Rigid-Flex PCB. KiCad, B
 The board contains the following
 
 ## PCB Components
+<p align="center">
+  <img align="center" width="433" height="343" src="https://user-images.githubusercontent.com/44171252/141358170-10a967a7-eaca-48de-96f8-a1d3fa247509.jpg">
+</p>
