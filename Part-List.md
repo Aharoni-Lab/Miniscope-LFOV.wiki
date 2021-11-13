@@ -5,48 +5,48 @@ The design files for the Miniscope housing and base plate can be found in the "[
 ### Objective Module body
 The 1.8-mm-WD objective module contains 3 achromatic lenses (#45-345, #49-656, #45-092, Edmund Optics) and a 3D printed spacer.
 <p align="center">
-  <img align="center" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part1_Obj_New_V2-n300-910_3Dprinter_11262019%20v1.png">
+  <img align="right" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part1_Obj_New_V2-n300-910_3Dprinter_11262019%20v1.png">
 </p>
 
 ### Emission Module body
 The emission module holds the excitation filter (4 × 4 × 1.1 mm, ET470/40x, Chroma), dichroic mirror (14 × 10 × 1 mm, T500spxr, Chroma), emission filter (10 × 10 × 1 mm, ET525/50m, Chroma), aspherical lens (#49-658, Edmund Optics), 3D printed lens holder, and concave lens (#45-019, Edmund Optics). 
 <p align="center">
-  <img align="center" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part2-DMEF_EWL_New_V6_4mmExF_RigidFlexPCB_LWD_08052021%20v2.png">
+  <img align="right" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part2-DMEF_EWL_New_V6_4mmExF_RigidFlexPCB_LWD_08052021%20v2.png">
 </p>
 
 ### CMOS Module body
 The sensor module is designed for holding the electrowetting lens (Corning Arctic 58N, Varioptics/Corning) driven by an EWL driver (MAX14515, Maxim) and a 5MP monochrome CMOS image sensor (MT9P031, Onsemi)
 <p align="center">
-  <img align="center" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part3_ELens-Sensor_V11_V3_02132020_BiggerPocket4EWL%20v2.png">
+  <img align="right" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part3_ELens-Sensor_V11_V3_02132020_BiggerPocket4EWL%20v2.png">
 </p>
 
 ### Cover
 <p align="center">
-  <img align="center" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_V4_Part2-Cover_4-3Dprint_11252019%20v14.png">
+  <img align="right" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_V4_Part2-Cover_4-3Dprint_11252019%20v14.png">
 </p>
 
 ### Spacer
 <p align="center">
-  <img align="center" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part1_Obj_New_V1_p2_06242019%20v11.png">
+  <img align="right" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part1_Obj_New_V1_p2_06242019%20v11.png">
 </p>
 
 3.5 mm tall spacer placed between L2-1 and L3-1
 ### Cable holder
 Hold the cable
 <p align="center">
-  <img align="center" width="615" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Cable-Cover_New_V2_03092020%20v4.png">
+  <img align="right" width="615" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Cable-Cover_New_V2_03092020%20v4.png">
 </p>
 
 ### Baseplate
 The base plate provides a rigid mount on the animal's skull for the Miniscope to attach to. It uses two set screws (4-40 x 1/4") to fix the Miniscope in place while imaging. It is important that the fit between the base plate and Miniscope is a slip fit with minimal gap. When the Miniscope is locked in place, the corner opposite the set screw should not make contact with the base plate. Instead the 2 side walls on either side of the corner make contact between the Miniscope and base plate and provide stable support.
 <p align="center">
-  <img align="center" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Baseplate_New_09032021%20v3.png">
+  <img align="right" width="1079" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Baseplate_New_09032021%20v3.png">
 </p>
 
 ### Cap
 Protective cap is used for protecting the GRIN lens and surgical region when not recording. 
 <p align="center">
-  <img align="center" width="615" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Cap_V2_03132020%20v2.png">
+  <img align="right" width="615" height="346" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Cap_V2_03132020%20v2.png">
 </p>
 
 ## Rigid-Flex PCB
