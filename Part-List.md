@@ -38,17 +38,16 @@ The sensor module is designed for holding the electrowetting lens (Corning Arcti
 
 ### L5 holder
 <p align="right">
-  <img align="center" width="200" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Cable-Cover_New_V2_03092020%20v4.png">
-</p>
-Hold the cable
-<br clear="all">
-
-
-### Cable holder
-<p align="right">
   <img align="center" width="200" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part3_Tube_p2_New_01212020%20v22%20v2.png">
 </p>
 Hold Lens L5
+<br clear="all">
+
+### Cable holder
+<p align="right">
+  <img align="center" width="200" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Cable-Cover_New_V2_03092020%20v4.png">
+</p>
+Hold the cable
 <br clear="all">
 
 ### Baseplate
