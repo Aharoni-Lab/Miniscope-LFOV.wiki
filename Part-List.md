@@ -162,7 +162,7 @@ The electrowetting lens (EWL) provides electronic focal length adjustment contro
 <tr>
 <td>1</td>
 <td>Varioptics/Corning</td>
-<td><a href="https://www.corning.com/worldwide/en/products/advanced-optics/product-materials/corning-varioptic-lenses/corning_varioptic_lenses_introduces_new_a-58n_variable_focus_liquid-lens.html " rel="nofollow">Corning Arctic 58N</a></td>
+<td><a href="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/Tunable%20Lens%2058N_04272020%20v5.png " rel="nofollow">Corning Arctic 58N</a></td>
 <td>6.25mm diameter, 60mm FL achromat used in the objective module</td>
 </tr>
 </tbody>
