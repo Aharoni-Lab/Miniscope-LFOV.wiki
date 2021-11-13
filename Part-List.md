@@ -95,4 +95,28 @@ Three achromatic lenses make up the majority of the optical imaging path. Three 
 
 
 ### Concave Lenses
-<img align="right" width="308" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/step_45019%20v1%20v1.png">
+<p>Three achromatic lenses make up the majority of the optical imaging path. Two of these lenses are 3mm diameter lenses and sit in the Objective Module, the third is a 4mm lens in the Emission Module and acts as a focusing tube lens. By mix and matching the focal lengths of the two lenses in the Objective Module, a range of working distances and fields-of-view can be achieved. For more information on that visit the <a class="internal present" href="/Aharoni-Lab/Miniscope-v4/wiki/Lens-Configurations">Lens Configurations</a> page. Below outlines the standard configuration which achieves single cell resolution, ~1mm diameter FOV, and ~1mm working distance:</p>
+<table role="table">
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Vendor</th>
+<th>Part Number</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>Edmund Optics</td>
+<td><a href="https://www.edmundoptics.com/p/3mm-dia-x-6mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5580/" rel="nofollow">45-089</a></td>
+<td>3mm diameter, 6mm FL achromat used in the objective module</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Edmund Optics</td>
+<td><a href="https://www.edmundoptics.com/p/4mm-dia-x-10mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/18408/" rel="nofollow">63-691</a></td>
+<td>4mm diameter, 10mm FL achromat used in the emission module</td>
+</tr>
+</tbody>
+</table>
