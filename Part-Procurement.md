@@ -90,7 +90,7 @@ The Miniscope body is composed of:
 </tbody>
 </table>
 
-In addition you will need MiniLFOV baseplates for mounting the Miniscope to the animal's skull. 
+In addition you will need MiniLFOV baseplates for mounting the Miniscope to the animal's skull and a Protective Cap to protect the GRIN lens. 
 <table role="table">
 <thead>
 <tr>
