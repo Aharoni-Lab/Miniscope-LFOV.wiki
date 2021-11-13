@@ -99,7 +99,7 @@ Three achromatic lenses make up the majority of the optical imaging path. Three 
 <table role="table">
 <thead>
 <tr>
-<th>Quantity</th>
+<th>Lens Number</th>
 <th>Vendor</th>
 <th>Part Number</th>
 <th>Description</th>
@@ -107,16 +107,54 @@ Three achromatic lenses make up the majority of the optical imaging path. Three 
 </thead>
 <tbody>
 <tr>
-<td>2</td>
+<td>1</td>
 <td>Edmund Optics</td>
-<td><a href="https://www.edmundoptics.com/p/3mm-dia-x-6mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5580/" rel="nofollow">45-089</a></td>
-<td>3mm diameter, 6mm FL achromat used in the objective module</td>
+<td><a href="https://www.edmundoptics.com/p/625mm-dia-x-60mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5815/" rel="nofollow">45-345</a></td>
+<td>6.25mm diameter, 60mm FL achromat used in the objective module</td>
 </tr>
 <tr>
 <td>1</td>
 <td>Edmund Optics</td>
-<td><a href="https://www.edmundoptics.com/p/4mm-dia-x-10mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/18408/" rel="nofollow">63-691</a></td>
-<td>4mm diameter, 10mm FL achromat used in the emission module</td>
+<td><a href="https://www.edmundoptics.com/p/9mm-diameter-x-12mm-efl-aspherized-achromatic-lens/10162/" rel="nofollow">49-656</a></td>
+<td>9mm diameter, 12mm FL aspherized achromat used in the objective module</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Edmund Optics</td>
+<td><a href="https://www.edmundoptics.com/p/9mm-dia-x-27mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5583/" rel="nofollow">45-092</a></td>
+<td>9mm diameter, 27mm FL achromat used in the objective module</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Edmund Optics</td>
+<td><a href="https://www.edmundoptics.com/p/125mm-diameter-x-14mm-efl-aspherized-achromatic-lens/10164/ " rel="nofollow">49-658</a></td>
+<td>12.5mm diameter, 14mm FL aspherized achromat used in the emissioin module</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Edmund Optics</td>
+<td><a href="https://www.edmundoptics.com/p/120mm-diameter-x48-fl-mgfsub2sub-coated-plano-concave-lens/5531/ " rel="nofollow">45-019</a></td>
+<td>12.0mm diameter, -48mm MgF2 Coated, Plano-Concave Lens used in the emission module</td>
+</tr>
+</tbody>
+</table>
+### Individual Components: Electrowetting Lens
+To adjust the focus on the Miniscope from software, the MiniLFOV uses an electrowetting lens from Varioptics/Corning. For largish quantities (20+) you can contact Varioptics directly and request part number "Corning Arctic 58N".
+<table role="table">
+<thead>
+<tr>
+<th>Lens Number</th>
+<th>Vendor</th>
+<th>Part Number</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Varioptics/Corning</td>
+<td><a href="https://www.corning.com/worldwide/en/products/advanced-optics/product-materials/corning-varioptic-lenses/corning_varioptic_lenses_introduces_new_a-58n_variable_focus_liquid-lens.html " rel="nofollow">Corning Arctic 58N</a></td>
+<td>6.25mm diameter, 60mm FL achromat used in the objective module</td>
 </tr>
 </tbody>
 </table>
