@@ -17,3 +17,11 @@ Requirements and suggestions:
 * If you do not need portability in your computer, a standard desktop should be able to handle the Miniscope Software without issue.
 
 ## Miniscope DAQ PCB/Box
+A Miniscope connects to a computer through a Miniscope DAQ PCB/Box. We are in the process of developing new Miniscope DAQs but currently you will use the already released Miniscope DAQ (Version 3.x) for the MiniLFOV. This means that if your lab currently uses Miniscopes, you just need to upload new Miniscope DAQ Firmware to the DAQ to enable MiniLFOV support.
+
+The Github Repo for the Miniscope DAQ v3.2 can be found here. This is only needed if you plan on fabricating, assembling, or modifying the DAQ yourself.
+
+Most users do not have a need to modify the DAQ and would prefer directly purchasing an assembled, programmed, and tested Miniscope DAQ. Below are link(s) to distribution companies that keep a stock of fully assembled Miniscope DAQs:
+
+Updated Minsicope DAQ from OEPS. This is our preferred DAQ as it comes with a few additional improvements over the Miniscope DAQ v3.2. These improvements can be found on the OEPS site.
+Miniscope DAQ PCB from LabMaker. LabMaker also sells a Miniscope DAQ in a box for substantially more. We suggest only getting the assembled and tested PCB from them and find a Miniscope DAQ box elsewhere. One place to get a 3D printed DAQ box is here.
