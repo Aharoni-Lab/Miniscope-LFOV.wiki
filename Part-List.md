@@ -60,6 +60,6 @@ The majority of the documentation for the MiniLFOV is centered around imaging ne
 ### Excitation Filter
 The excitation filter is a 4mm x 4mm x 1.1mm band-pass optical filter used to narrow the spectrum of the excitation LED. For exciting GCaMP's we suggest using:
 
-Vendor: Chroma
-Part Number: ET470/40x
-Note: Diced to 4mm x 4mm in size
+* Vendor: Chroma
+* Part Number: ET470/40x
+* Note: Diced to 4mm x 4mm in size
