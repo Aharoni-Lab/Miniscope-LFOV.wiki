@@ -186,3 +186,33 @@ To adjust the focus on the Miniscope from software, the MiniLFOV uses an electro
 
 ### Individual Components: Optical Filters
 You will need to get 3 optical filters for the MiniLFOV. These are standard GCaMP/GFP filters but they need to be diced to a small, custom size. We recommend getting these lenses from Chroma as they are very familiar with the Miniscope project and often keep these custom diced filters in stock. You can also ask Chroma to dice most of the filters they sell if you want to image other wavelengths.
+<table role="table">
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Vendor</th>
+<th>Part Number</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Chroma</td>
+<td>ET470/40x</td>
+<td>4mm x 4mm x 1mm excitation filter. Make sure to say this size (or say it is for the V4 Miniscope) in the request</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Chroma</td>
+<td>ET525/50m</td>
+<td>4mm x 4mm x 1mm emission filter. Make sure to say this size (or say it is for the V4 Miniscope) in the request</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Chroma</td>
+<td>T495lpxr</td>
+<td>6mm x 4mm x 1mm dichroic filter. Make sure to say this size (or say it is for the V4 Miniscope) in the request</td>
+</tr>
+</tbody>
+</table>
