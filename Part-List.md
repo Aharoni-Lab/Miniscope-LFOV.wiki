@@ -149,6 +149,7 @@ The electrowetting lens (EWL) provides electronic focal length adjustment contro
 * Part Number: Corning Arctic 58N
 * Description: The A-58N lens is designed specifically for variable focus products needing a large clear aperture and high optical quality; such as optical instruments for life sciences, ophthalmology, scientific instruments, and microscopes. The new large aperture lens features 15 diopters of dynamic range, 7 cm focus ability, and offers the same low power consumption, high shock resistance, and fast-focus ability 
 
+
 <table role="table">
 <thead>
 <tr>
