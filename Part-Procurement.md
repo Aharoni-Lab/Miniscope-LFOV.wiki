@@ -275,3 +275,5 @@ Any 50ohm coaxial cable will work with the Miniscope system but we recommend usi
 </tr>
 </tbody>
 </table>
+
+## Helpful Tools
