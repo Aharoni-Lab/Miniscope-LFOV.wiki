@@ -200,19 +200,19 @@ You will need to get 3 optical filters for the MiniLFOV. These are standard GCaM
 <td>1</td>
 <td>Chroma</td>
 <td>ET470/40x</td>
-<td>4mm x 4mm x 1mm excitation filter. Make sure to say this size (or say it is for the V4 Miniscope) in the request</td>
+<td>4mm x 4mm x 1.1mm excitation filter. Make sure to say this size in the request</td>
 </tr>
 <tr>
 <td>1</td>
 <td>Chroma</td>
 <td>ET525/50m</td>
-<td>4mm x 4mm x 1mm emission filter. Make sure to say this size (or say it is for the V4 Miniscope) in the request</td>
+<td>10mm x 10mm x 1mm emission filter. Make sure to say this size in the request</td>
 </tr>
 <tr>
 <td>1</td>
 <td>Chroma</td>
-<td>T495lpxr</td>
-<td>6mm x 4mm x 1mm dichroic filter. Make sure to say this size (or say it is for the V4 Miniscope) in the request</td>
+<td>T500spxr</td>
+<td>14mm x 10mm x 1mm dichroic filter. Make sure to say this size in the request</td>
 </tr>
 </tbody>
 </table>
