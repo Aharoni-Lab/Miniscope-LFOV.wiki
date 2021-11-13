@@ -216,4 +216,4 @@ You will need to get 3 optical filters for the MiniLFOV. These are standard GCaM
 </tr>
 </tbody>
 </table>
-Contact Dick Steward (dstewart@chroma.com) to get a quote from Chroma.
+Contact Dick Steward (<a href="mailto:dstewart@chroma.com">dstewart@chroma.com</a>) to get a quote from Chroma.
