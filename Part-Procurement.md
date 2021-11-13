@@ -110,10 +110,5 @@ In addition you will need MiniLFOV baseplates for mounting the Miniscope to the 
 <td>Protective Cap</td>
 <td>resin</td>
 </tr>
-<tr>
-<td>1</td>
-<td>Sensor Module Body</td>
-<td>resin</td>
-</tr>
 </tbody>
 </table>
