@@ -54,21 +54,18 @@ The Miniscope body is composed of:
 <tbody>
 <tr>
 <td>1</td>
+<td>Objective Module</td>
+<td>resin</td>
+</tr>
+<tr>
 <td>1</td>
 <td>Objective Module</td>
 <td>resin</td>
 </tr>
 <tr>
-<td>2</td>
-<td>Edmund Optics</td>
-<td><a href="https://www.edmundoptics.com/p/9mm-diameter-x-12mm-efl-aspherized-achromatic-lens/10162/" rel="nofollow">49-656</a></td>
-<td>9mm diameter, 12mm FL aspherized achromat used in the objective module</td>
-</tr>
-<tr>
-<td>3</td>
-<td>Edmund Optics</td>
-<td><a href="https://www.edmundoptics.com/p/9mm-dia-x-27mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5583/" rel="nofollow">45-092</a></td>
-<td>9mm diameter, 27mm FL achromat used in the objective module</td>
+<td>1</td>
+<td>Objective Module</td>
+<td>resin</td>
 </tr>
 </tbody>
 </table>
