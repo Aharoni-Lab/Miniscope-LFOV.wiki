@@ -59,13 +59,13 @@ The MiniLFOV's working distance (distance between the bottom of the Miniscope an
 <td>6.25mm diameter, 60mm FL achromat used in the objective module</td>
 </tr>
 <tr>
-<td>2</td>
+<td>1</td>
 <td>Edmund Optics</td>
 <td><a href="https://www.edmundoptics.com/p/9mm-diameter-x-18mm-efl-aspherized-achromatic-lens/10163/" rel="nofollow">49-657</a></td>
 <td>9mm diameter, 18mm FL aspherized achromat used in the objective module</td>
 </tr>
 <tr>
-<td>3</td>
+<td>1</td>
 <td>Edmund Optics</td>
 <td><a href="https://www.edmundoptics.com/p/9mm-dia-x-36mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5748/" rel="nofollow">45-264</a></td>
 <td>9mm diameter, 36mm FL achromat used in the objective module</td>
