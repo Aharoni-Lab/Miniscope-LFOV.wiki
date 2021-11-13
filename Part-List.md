@@ -6,7 +6,6 @@ The design files for the Miniscope housing and base plate can be found in the "[
 <p align="right">
   <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part1_Obj_New_V2-n300-910_3Dprinter_11262019%20v1.png">
 </p>
-
 The 1.8-mm-WD objective module contains 3 achromatic lenses (#45-345, #49-656, #45-092, Edmund Optics) and a 3D printed spacer.
 <br clear="all">
 
@@ -15,47 +14,47 @@ The 1.8-mm-WD objective module contains 3 achromatic lenses (#45-345, #49-656, #
   <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part2-DMEF_EWL_New_V6_4mmExF_RigidFlexPCB_LWD_08052021%20v2.png">
 </p>
 The emission module holds the excitation filter (4 × 4 × 1.1 mm, ET470/40x, Chroma), dichroic mirror (14 × 10 × 1 mm, T500spxr, Chroma), emission filter (10 × 10 × 1 mm, ET525/50m, Chroma), aspherical lens (#49-658, Edmund Optics), 3D printed lens holder, and concave lens (#45-019, Edmund Optics).
- 
-
+<br clear="all"> 
 
 ### CMOS Module body
 <p align="right">
   <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part3_ELens-Sensor_V11_V3_02132020_BiggerPocket4EWL%20v2.png">
 </p>
 The sensor module is designed for holding the electrowetting lens (Corning Arctic 58N, Varioptics/Corning) driven by an EWL driver (MAX14515, Maxim) and a 5MP monochrome CMOS image sensor (MT9P031, Onsemi)
-
-
+<br clear="all">
 
 ### Cover
 <p align="right">
   <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_V4_Part2-Cover_4-3Dprint_11252019%20v14.png">
 </p>
+<br clear="all">
 
 ### Spacer
 <p align="right">
   <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Part1_Obj_New_V1_p2_06242019%20v11.png">
 </p>
-
 3.5 mm tall spacer placed between L2-1 and L3-1
+<br clear="all">
+
+
 ### Cable holder
 <p align="right">
   <img align="center" width="200" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Cable-Cover_New_V2_03092020%20v4.png">
 </p>
 Hold the cable
-
+<br clear="all">
 
 ### Baseplate
 <p align="right">
   <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Mini_Baseplate_New_09032021%20v3.png">
 </p>
 The base plate provides a rigid mount on the animal's skull for the Miniscope to attach to. It uses two set screws (4-40 x 1/4") to fix the Miniscope in place while imaging. It is important that the fit between the base plate and Miniscope is a slip fit with minimal gap. When the Miniscope is locked in place, the corner opposite the set screw should not make contact with the base plate. Instead the 2 side walls on either side of the corner make contact between the Miniscope and base plate and provide stable support.
-
-
+<br clear="all">
 
 ### Cap
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Assembly/Printed%20bodies/Monkey_Cap_V2_03132020%20v2.png">
 Protective cap is used for protecting the GRIN lens and surgical region when not recording. 
-
+<br clear="all">
 
 
 
@@ -74,6 +73,7 @@ The excitation filter is a 4mm x 4mm x 1.1mm band-pass optical filter used to na
 * Vendor: Chroma
 * Part Number: ET470/40x
 * Note: Diced to 4mm x 4mm in size
+<br clear="all">
 
 ### Emission Filter
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/raw/master/img/Componets/Filter_4mmx4mm_Emission.PNG">
@@ -82,6 +82,7 @@ The emission filter is a 10mm x 10mm x 1mm long-pass or band-pass optical filter
 * Vendor: Chroma
 * Part Number: ET525/50m
 * Note: Diced to 10mm x 10mm in size
+<br clear="all">
 
 ### Dichroic
 <img align="right" width="200" src="https://github.com/Aharoni-Lab/Miniscope-v4/raw/master/img/Componets/Filter_4mmx6mm_Dichroic.PNG">
@@ -90,20 +91,21 @@ TThe dichroic is a 14mm x 10mm x 1mm filter used to reflect short, excitation wa
 * Vendor: Chroma
 * Part Number: ET500spxr
 * Note: Diced to 14mm x 10mm in size
+<br clear="all">
 
 ## Lenses
 ### Achromatic Lenses
-
-Three achromatic lenses make up the majority of the optical imaging path. Three achromatic lenses L1 (d=6.25 mm, focal length=60 mm, #45-345, Edmund Optics), L2-1 (d=9 mm, focal length=12 mm, #49-656, Edmund Optics), and L3-1 (d=9 mm, focal length=27 mm, #45-092, Edmund Optics) are used to build the 1.8-mm-WD objective module with a 3.5 mm tall spacer placed between L2-1 and L3-1. One aspherical lens (d=12.5 mm, focal length=14 mm, #49-658, Edmund Optics) and a concave lens (d=12 mm, focal length=-48 mm, #45-019, Edmund Optics) with a lens holder are placed into the emission module body to form the tube lens of the MiniLFOV. For more information on that visit the Lens Configurations page. Below outlines the standard configuration which achieves single cell resolution, ~3.1mm X 2.3mm diameter FOV, and 1.9mm working distance:
-
 <img align="right" width="154" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/step_49658%20v1%20v1.png">
 <img align="right" width="110" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/step_45092%20v1%20v1.png">
 <img align="right" width="110" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/step_49656%20v1%20v1.png">
 <img align="right" width="77" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/step_45345%20v2.png">
-
+Three achromatic lenses make up the majority of the optical imaging path. Three achromatic lenses L1 (d=6.25 mm, focal length=60 mm, #45-345, Edmund Optics), L2-1 (d=9 mm, focal length=12 mm, #49-656, Edmund Optics), and L3-1 (d=9 mm, focal length=27 mm, #45-092, Edmund Optics) are used to build the 1.8-mm-WD objective module with a 3.5 mm tall spacer placed between L2-1 and L3-1. One aspherical lens (d=12.5 mm, focal length=14 mm, #49-658, Edmund Optics) and a concave lens (d=12 mm, focal length=-48 mm, #45-019, Edmund Optics) with a lens holder are placed into the emission module body to form the tube lens of the MiniLFOV. For more information on that visit the Lens Configurations page. Below outlines the standard configuration which achieves single cell resolution, ~3.1mm X 2.3mm diameter FOV, and 1.9mm working distance:
+<br clear="all">
 
 ### Concave Lenses
+<img align="right" width="77" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/step_45019%20v1%20v1.png">
 <p>Three achromatic lenses make up the majority of the optical imaging path. Two of these lenses are 3mm diameter lenses and sit in the Objective Module, the third is a 4mm lens in the Emission Module and acts as a focusing tube lens. By mix and matching the focal lengths of the two lenses in the Objective Module, a range of working distances and fields-of-view can be achieved. For more information on that visit the <a class="internal present" href="/Aharoni-Lab/Miniscope-v4/wiki/Lens-Configurations">Lens Configurations</a> page. Below outlines the standard configuration which achieves single cell resolution, ~1mm diameter FOV, and ~1mm working distance:</p>
+
 <table role="table">
 <thead>
 <tr>
