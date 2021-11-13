@@ -142,7 +142,7 @@ Three achromatic lenses make up the majority of the optical imaging path. Three 
 ### Individual Components: Electrowetting Lens
 The electrowetting lens (EWL) provides electronic focal length adjustment controllable through the Miniscope DAQ Software. The range of focal length adjustment depends on the other optics used in the optical path. When using the standard MiniLFOV optical configuration, this EWL provides +/-150um of adjustment. The EWL can be purchased from multiple vendors.
 <p align="right">
-  <img align="right" width="488" height="365" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/Tunable%20Lens%2058N_04272020%20v5.png">
+  <img align="right" width="244" height="182" src="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/Tunable%20Lens%2058N_04272020%20v5.png">
 </p>
 
 * Manufacturer: Corning (Varioptics)
@@ -162,7 +162,9 @@ The electrowetting lens (EWL) provides electronic focal length adjustment contro
 <tr>
 <td>1</td>
 <td>Varioptics/Corning</td>
-<td><a href="https://github.com/Aharoni-Lab/Miniscope-LFOV/blob/main/img/Componets/Tunable%20Lens%2058N_04272020%20v5.png " rel="nofollow">Corning Arctic 58N</a></td>
+<td><a href="https://www.corning.com/worldwide/en/products/advanced-optics/product-materials/corning-varioptic-lenses/corning_varioptic_lenses_introduces_new_a-58n_variable_focus_liquid-lens.html 
+
+" rel="nofollow">Corning Arctic 58N</a></td>
 <td>6.25mm diameter, 60mm FL achromat used in the objective module</td>
 </tr>
 </tbody>
