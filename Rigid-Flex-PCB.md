@@ -17,3 +17,5 @@ The V4 Miniscope electronics are all housed on a single Rigid-Flex PCB. KiCad, B
 * Bottom flexPC solder mask is on "Eco2_User" gerber
 
 The board contains the following
+
+## PCB Components
