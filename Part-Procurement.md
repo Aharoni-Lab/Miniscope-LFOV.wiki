@@ -163,3 +163,22 @@ We have tested the MiniLFOV using lenses from Edmund Optics. Below is the standa
 </tr>
 </tbody>
 </table>
+### Individual Components: Electrowetting Lens
+<table role="table">
+<thead>
+<tr>
+<th>Lens Number</th>
+<th>Vendor</th>
+<th>Part Number</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Edmund Optics</td>
+<td><a href="https://www.edmundoptics.com/p/625mm-dia-x-60mm-fl-mgfsub2sub-coated-achromatic-doublet-lens/5815/" rel="nofollow">45-345</a></td>
+<td>6.25mm diameter, 60mm FL achromat used in the objective module</td>
+</tr>
+</tbody>
+</table>
